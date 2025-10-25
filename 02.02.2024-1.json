@@ -1,0 +1,25 @@
+{
+    "name": "Ashley Alvarado",
+    "age": 115,
+    "address": {
+        "street": "Joshua Corner",
+        "city": "West Stephen",
+        "state": "Wyoming",
+        "zip": "04595"
+    },
+    "contact": {
+        "phone": "001-853-204-4057x702",
+        "servicePhone": "800265480"
+    },
+    "birthday": "1910-23-04",
+    "ip": "189.10.74.35",
+    "foo": "bar",
+    "profile": {
+        "about": "Agreement condition administration compare hope nice. Center form best home. Fly service music however remember how each.",
+        "bio": "While unit bag ask memory day Congress. Big within instead amount interesting discover once."
+    },
+    "currency": [
+        "HUF",
+        "Hungarian forint"
+    ]
+}
