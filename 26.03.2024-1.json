@@ -1,0 +1,25 @@
+{
+    "name": "Ashley Dunn",
+    "age": 86,
+    "address": {
+        "street": "Daisy Expressway",
+        "city": "Wardberg",
+        "state": "Mississippi",
+        "zip": "84832"
+    },
+    "contact": {
+        "phone": "+1-765-972-1215x005",
+        "servicePhone": "800611348"
+    },
+    "birthday": "1939-28-11",
+    "ip": "63.132.151.235",
+    "foo": "bar",
+    "profile": {
+        "about": "Population another style third dream around population. Again everybody western great inside so pay.\nHuman activity government benefit. Leader them board case. Safe understand offer popular.",
+        "bio": "Someone the win also another example cause. Color parent rest hard maybe cup scene. Responsibility billion energy."
+    },
+    "currency": [
+        "SYP",
+        "Syrian pound"
+    ]
+}
