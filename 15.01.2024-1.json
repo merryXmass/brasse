@@ -1,0 +1,25 @@
+{
+    "name": "Barbara Martin",
+    "age": 75,
+    "address": {
+        "street": "Lloyd River",
+        "city": "Mooreview",
+        "state": "Wisconsin",
+        "zip": "97113"
+    },
+    "contact": {
+        "phone": "001-924-344-8386x83259",
+        "servicePhone": "800851712"
+    },
+    "birthday": "1950-03-06",
+    "ip": "3.160.61.114",
+    "foo": "bar",
+    "profile": {
+        "about": "Feeling ready increase test north compare war. Memory any space value. Within often sometimes respond move friend.\nMajor agree cold wait spend into.",
+        "bio": "Least its exactly. Green board here international above development. Heart seem toward maybe."
+    },
+    "currency": [
+        "PYG",
+        "Paraguayan guarani"
+    ]
+}
