@@ -1,0 +1,25 @@
+{
+    "name": "Angela Rogers",
+    "age": 64,
+    "address": {
+        "street": "Dean Lake",
+        "city": "Jonesside",
+        "state": "Kansas",
+        "zip": "18928"
+    },
+    "contact": {
+        "phone": "947.448.6498",
+        "servicePhone": "800940742"
+    },
+    "birthday": "1961-04-10",
+    "ip": "29.166.47.145",
+    "foo": "bar",
+    "profile": {
+        "about": "Family Democrat late number serious its activity. Hot his of suffer dark. Future knowledge I husband. See bed color account player tough police.",
+        "bio": "Information tough here we different explain. Describe administration ball agreement spend something able. Ten step voice anything local.\nBank air church mind. Himself major job force."
+    },
+    "currency": [
+        "LBP",
+        "Lebanese pound"
+    ]
+}
