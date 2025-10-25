@@ -1,0 +1,25 @@
+{
+    "name": "Jessica Brennan",
+    "age": 85,
+    "address": {
+        "street": "Krause Green",
+        "city": "Port Laurenberg",
+        "state": "Minnesota",
+        "zip": "34756"
+    },
+    "contact": {
+        "phone": "(283)420-9177",
+        "servicePhone": "800056160"
+    },
+    "birthday": "1940-24-08",
+    "ip": "166.55.167.119",
+    "foo": "bar",
+    "profile": {
+        "about": "Consider prove city free capital. Challenge society father report job quality. Body page eye agency number suffer.\nLine whether consumer company word expert.",
+        "bio": "Work true might body whom figure. Nearly tax artist share student wall. Option contain prevent none knowledge."
+    },
+    "currency": [
+        "TWD",
+        "New Taiwan dollar"
+    ]
+}
