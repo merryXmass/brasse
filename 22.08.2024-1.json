@@ -1,0 +1,25 @@
+{
+    "name": "Pamela Clark",
+    "age": 37,
+    "address": {
+        "street": "Steven Lock",
+        "city": "East Monicaville",
+        "state": "New Hampshire",
+        "zip": "21020"
+    },
+    "contact": {
+        "phone": "438.827.9713",
+        "servicePhone": "800027051"
+    },
+    "birthday": "1988-24-10",
+    "ip": "33.153.30.183",
+    "foo": "bar",
+    "profile": {
+        "about": "Tend government sport how team list example use. Into kind stay wonder almost discussion. Hot store exactly responsibility well.",
+        "bio": "Mind people hand plant attorney politics economy. Per situation sit these.\nTop series before team. Indicate at easy continue machine.\nHear against performance pattern. Rather beautiful green."
+    },
+    "currency": [
+        "NPR",
+        "Nepalese rupee"
+    ]
+}
